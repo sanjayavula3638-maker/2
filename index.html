@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Alisha ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🎵 MUSIC -->
+<audio autoplay loop>
+  <source src="https://www2.cs.uic.edu/~i101/SoundFiles/CanonInD.mp3">
+</audio>
+
+<!-- 💖 HOME -->
+<div id="home" class="page active">
+    <h1>Alisha ❤️</h1>
+    <p>I made something special for you... 🥺</p>
+    <button onclick="showPage('chat')">Start</button>
+</div>
+
+<!-- 💬 CHAT -->
+<div id="chat" class="page">
+    <h2>Our Chat 💬</h2>
+    <div class="chat">
+        <div class="msg">Rey Alisha...</div>
+        <div class="msg me">I think you are upset 😔</div>
+        <div class="msg">You didn’t reply...</div>
+        <div class="msg me">I’m really sorry...</div>
+        <div class="msg me">Network issue... I didn’t see your message 💔</div>
+    </div>
+    <button onclick="startApology()">Continue</button>
+</div>
+
+<!-- 💔 APOLOGY -->
+<div id="apology" class="page">
+    <h1>I'm Sorry Alisha 💔</h1>
+    <p>
+        I didn’t ignore you... it was a network issue 😔 nenu        kavali ani cheyaledhu ra adhi net raleyy aa time lo nijam inka idhi repeate cheyanu ra ala matladakuu ra nana epudu <br><br>
+        I understand it hurt you... 🥺 naku ardham aiendhi adhi niku baga dispoint ani kani adhi ala ainedhi inka epudu repeate cheyanu ra 🥺 <br><br>
+        Please forgive me ❤️
+    </p>
+
+    <button class="yes" onclick="showPopup()">YES ❤️</button>
+    <button class="no" id="noBtn">NO 😈</button>
+</div>
+
+<!-- 🎁 POPUP -->
+<div class="popup" id="popup">
+    <h2>sorry raa ❤️</h2>
+    <p>YOUR THE BEST AND PRESIOUS GIFT IN MY LIFE 🫂 💖</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
